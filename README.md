@@ -90,6 +90,7 @@ The package covers 101 languages in three tiers. Dedicated and script-tier norma
 | Kannada | `kn` | [`KannadaNormalizer`](https://kurianbenoy.github.io/whisper_normalizer/indic_normalizer.html#kannadanormalizer) | dedicated | always | kept | yes |
 | Malayalam | `ml` | [`MalayalamNormalizer`](https://kurianbenoy.github.io/whisper_normalizer/indic_normalizer.html#malayalamnormalizer) | dedicated | always | kept | yes |
 | Odia | `or` | [`OdiaNormalizer`](https://kurianbenoy.github.io/whisper_normalizer/indic_normalizer.html#odianormalizer) | dedicated | always | kept | yes |
+| Portuguese | `pt` | [`PortugueseTextNormalizer`](https://kurianbenoy.github.io/whisper_normalizer/international.html#portuguesetextnormalizer) | dedicated | tts\_mode | kept | yes |
 | Punjabi | `pa` | [`PunjabiNormalizer`](https://kurianbenoy.github.io/whisper_normalizer/indic_normalizer.html#punjabinormalizer) | dedicated | always | kept | yes |
 | Russian | `ru` | [`RussianTextNormalizer`](https://kurianbenoy.github.io/whisper_normalizer/international.html#russiantextnormalizer) | dedicated | tts\_mode | kept | yes |
 | Spanish | `es` | [`SpanishTextNormalizer`](https://kurianbenoy.github.io/whisper_normalizer/international.html#spanishtextnormalizer) | dedicated | tts\_mode | kept | yes |
@@ -100,7 +101,7 @@ The package covers 101 languages in three tiers. Dedicated and script-tier norma
 | Nepali | `ne` | [`DevanagariNormalizer`](https://kurianbenoy.github.io/whisper_normalizer/indic_normalizer.html#devanagarinormalizer) | script | always (Hindi number words) | kept | no |
 | Sanskrit | `sa` | [`DevanagariNormalizer`](https://kurianbenoy.github.io/whisper_normalizer/indic_normalizer.html#devanagarinormalizer) | script | always (Hindi number words) | kept | no |
 
-The other 82 languages use the generic tier: Unicode NFC, brackets and punctuation removed, case folded, combining marks kept. Digits become words only with `tts_mode=True`, which 33 of them support.
+The other 81 languages use the generic tier: Unicode NFC, brackets and punctuation removed, case folded, combining marks kept. Digits become words only with `tts_mode=True`, which 32 of them support.
 
 `Normalizer(code)` exposes `.tier` and `.capabilities`, while [`supported_languages()`](https://kurianbenoy.github.io/whisper_normalizer/normalizer_api.html#supported_languages) returns the full list.
 
